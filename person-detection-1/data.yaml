@@ -1,0 +1,12 @@
+names:
+- people
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: person-detection-7lo3l
+  url: https://universe.roboflow.com/genevieves-workspace-bdofm/person-detection-7lo3l/dataset/1
+  version: 1
+  workspace: genevieves-workspace-bdofm
+test: ../test/images
+train: ../train/images
+val: ../valid/images
